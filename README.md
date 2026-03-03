@@ -1,2 +1,2 @@
 # Tabuada
-atividade que foi feito uma tabuda com javascript
+Atividade que foi feito uma tabuda com javascript.
